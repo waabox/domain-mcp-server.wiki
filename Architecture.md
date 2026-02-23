@@ -5,21 +5,21 @@
 Domain MCP Server follows **Domain-Driven Design (DDD)** with clear layer separation:
 
 ```
-┌─────────────────────────────────────────────────┐
+┌──────────────────────────────────────────────────┐
 │                   Interfaces                     │
 │         REST Controllers / MCP Tools             │
-├─────────────────────────────────────────────────┤
+├──────────────────────────────────────────────────┤
 │                  Application                     │
 │   CodeContextService, ProjectSyncService,        │
 │   GraphQueryService, ProjectService              │
-├─────────────────────────────────────────────────┤
+├──────────────────────────────────────────────────┤
 │                    Domain                        │
 │  Project, SourceClass, SourceMethod, ProjectGraph│
 │  SourceParser, Repositories, Value Objects       │
-├─────────────────────────────────────────────────┤
+├──────────────────────────────────────────────────┤
 │                 Infrastructure                   │
 │  JDBI3 + PostgreSQL, JGit, Claude API, Flyway    │
-└─────────────────────────────────────────────────┘
+└──────────────────────────────────────────────────┘
 ```
 
 ## Package Structure
