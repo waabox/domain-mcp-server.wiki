@@ -10,14 +10,14 @@ Last Analyzed Commit ────► HEAD
           └──── git diff ────┘
                     │
                     ▼
-         ┌──────────────────┐
+         ┌───────────────────┐
          │  Delta Detection  │
-         │                  │
+         │                   │
          │  Added classes    │
          │  Updated classes  │
          │  Deleted classes  │
          │  Unchanged classes│
-         └────────┬─────────┘
+         └────────┬──────────┘
                   │
                   ▼
          ┌──────────────────┐
