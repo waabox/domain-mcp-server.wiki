@@ -5,11 +5,11 @@ Repository analysis is a two-phase process: **static parsing** (fast, reliable) 
 ## Overview
 
 ```
-┌─────────────┐     ┌─────────────┐     ┌─────────────┐     ┌──────────────┐
-│  Git Clone  │ ──► │Static Parse │ ──► │  Persist DB │ ──► │   Claude     │
+┌─────────────┐     ┌──────────────┐     ┌─────────────┐     ┌──────────────┐
+│  Git Clone  │ ──► │Static Parse  │ ──► │  Persist DB │ ──► │   Claude     │
 │  (JGit)     │     │(SourceParser)│     │ (classes,   │     │ Enrichment   │
-│             │     │             │     │  methods)   │     │ (optional)   │
-└─────────────┘     └─────────────┘     └─────────────┘     └──────────────┘
+│             │     │              │     │  methods)   │     │ (optional)   │
+└─────────────┘     └──────────────┘     └─────────────┘     └──────────────┘
 ```
 
 ## Phase 1: Static Parsing
