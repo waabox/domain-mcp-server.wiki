@@ -1,6 +1,6 @@
 # MCP Tools
 
-When running with `MCP_STDIO=true`, the server exposes 9 tools via the Model Context Protocol (stdio transport). These tools are designed for integration with Claude Code and other MCP-compatible AI assistants.
+When running with `MCP_STDIO=true`, the server exposes 9 tools via the Model Context Protocol (stdio transport). These tools query the in-memory project graph and are designed for integration with Claude Code and other MCP-compatible AI assistants.
 
 ## Tool Reference
 
@@ -145,15 +145,6 @@ Add to your MCP settings:
 }
 ```
 
-## Recommended Workflow with Datadog
+## Datadog Integration
 
-See [Datadog Correlation](Datadog-Correlation) for the full workflow.
-
-```
-1. trace_list_error_traces      → Get error traces from Datadog
-2. log_correlate                → Get full stack trace from logs
-3. get_stack_trace_context      → Correlate with business context
-4. get_class_context /          → Deep dive into specific classes
-   get_method_context
-5. get_class_dependencies       → Understand system connectivity
-```
+These tools work alongside [datadog-mcp-server](https://github.com/waabox/datadog-mcp-server) for stack trace correlation. See [Datadog Integration](Datadog-Integration) for the full workflow.
