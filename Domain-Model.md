@@ -31,7 +31,7 @@ PENDING ──────► ANALYZING ──────► ANALYZED
                     ▼                │       ▼
                   ERROR ◄────────────┘    ERROR
                     │                       │
-                    ├──► ANALYZING           ├──► SYNCING
+                    ├──► ANALYZING          ├──► SYNCING
                     └──► SYNCING            └──► ANALYZING
 ```
 
