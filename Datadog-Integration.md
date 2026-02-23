@@ -8,24 +8,24 @@ The workflow combines two MCP servers:
 
 ```
 ┌───────────────────────────────────────────────────────────────┐
-│                    datadog-mcp-server                          │
+│                    datadog-mcp-server                         │
 │            github.com/waabox/datadog-mcp-server               │
 │                                                               │
 │  1. trace_list_error_traces   →  Get error traces             │
 │  2. trace_inspect_error_trace →  Inspect specific trace       │
-│  3. log_correlate             →  Get full stack trace          │
+│  3. log_correlate             →  Get full stack trace         │
 │                                                               │
 └───────────────────────┬───────────────────────────────────────┘
                         │ stack trace frames
                         ▼
 ┌───────────────────────────────────────────────────────────────┐
-│                    domain-mcp-server                           │
-│                       (this project)                           │
+│                    domain-mcp-server                          │
+│                       (this project)                          │
 │                                                               │
 │  4. get_stack_trace_context   →  Business context per frame   │
 │  5. get_class_context         →  Deep dive into a class       │
 │  6. get_method_context        →  Deep dive into a method      │
-│  7. get_class_dependencies    →  System connectivity           │
+│  7. get_class_dependencies    →  System connectivity          │
 │                                                               │
 └───────────────────────────────────────────────────────────────┘
 ```
