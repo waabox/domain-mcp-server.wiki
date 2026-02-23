@@ -96,12 +96,12 @@ The same services are exposed via REST (HTTP) and MCP (stdio). The MCP server is
 
 ```
                     ┌──────────────┐
-                    │  Git Remote   │
+                    │  Git Remote  │
                     └──────┬───────┘
                            │ clone (JGit)
                            ▼
                     ┌──────────────┐
-                    │ Source Files  │
+                    │ Source Files │
                     └──────┬───────┘
                            │ parse (SourceParser)
                            ▼
