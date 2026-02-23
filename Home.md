@@ -28,15 +28,15 @@ Built with Java 21, Spring Boot 3.3.6, PostgreSQL + JDBI3, and the Model Context
 ## What It Does
 
 ```
-Git Repository ──► Static Parsing ──► Claude Enrichment ──► PostgreSQL
-                   (JGit + AST)       (business context)     (classes, methods, endpoints)
-                                                                    │
-                                                                    ▼
-                                                           MCP Tools / REST API
-                                                                    │
-                                                                    ▼
-                                                         Datadog Stack Trace
-                                                           Correlation
+Git Repository ──► Static Parsing ──► Claude Enrichment ──────────► PostgreSQL
+                   (JGit + AST)       (business context)    (classes, methods, endpoints)
+                                                                        │
+                                                                        ▼
+                                                              MCP Tools - REST API
+                                                                        │
+                                                                        ▼
+                                                               Datadog Stack Trace
+                                                                   Correlation
 ```
 
 1. **Clone & Parse** — Clones repositories via JGit and statically extracts classes, methods, dependencies, and HTTP endpoints using language-specific parsers.
